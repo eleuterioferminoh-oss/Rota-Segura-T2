@@ -1,5 +1,7 @@
 # Rota Segura — Sistema de Locação de Veículos
 
+Nome completo: Hugo Eleutério Fermino
+
 Projeto acadêmico desenvolvido em **Java 17+**, com interface gráfica **Swing** e organização em camadas. O projeto pode ser importado no Eclipse e as telas podem ser inspecionadas pelo WindowBuilder.
 
 ## Situação atual
