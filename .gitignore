@@ -1,0 +1,18 @@
+# Compilacao Java / Eclipse
+bin/
+out/
+*.class
+.metadata/
+
+# Arquivos temporarios e logs
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Dados locais da aplicacao: nao enviar dados de clientes ao repositorio
+data/*.dat
+data/*.bak
+data/relatorio_fechamento.txt
+data/comprovante_*.txt
