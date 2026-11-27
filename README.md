@@ -124,12 +124,3 @@ O `.gitignore` evita incluir automaticamente arquivos `.dat` e documentos gerado
 Para migrar os arquivos locais, execute primeiro `com.rotasegura.main.TesteMigracaoDados` ou `com.rotasegura.migracao.MigradorDadosMySQL` sem argumentos de execução: esse é o modo de simulação e não altera o banco. A importação real exige `--executar` e só é permitida quando as tabelas `clientes`, `veiculos` e `contratos` estiverem vazias. Os arquivos `.dat` não são removidos nem modificados. Faça uma cópia de segurança antes de importar.
 
 Configure `ROTA_SEGURA_DB_USER` e `ROTA_SEGURA_DB_PASSWORD`; para iniciar a aplicação usando o banco, configure também `ROTA_SEGURA_USAR_MYSQL=true`. Execute `database/rota_segura.sql` no Workbench e adicione o MySQL Connector/J ao Build Path. Consulte [docs/INTEGRACAO_MYSQL_ETAPA6.md](docs/INTEGRACAO_MYSQL_ETAPA6.md). Execute `com.rotasegura.main.TesteIntegracaoMySQL` para um diagnóstico somente leitura e siga [docs/VALIDACAO_FINAL_MYSQL.md](docs/VALIDACAO_FINAL_MYSQL.md) para os testes funcionais. O ZIP não inclui o Connector/J; ele deve ser adicionado ao Build Path do Eclipse.
-
-## Documentação complementar
-
-- [Estrutura e responsabilidades dos pacotes](docs/ESTRUTURA_DO_PROJETO.md)
-- [Roteiro de testes manuais](docs/ROTEIRO_DE_TESTES.md)
-- [Validação final do MySQL](docs/VALIDACAO_FINAL_MYSQL.md)
-- [Preparação do repositório GitHub](docs/GITHUB.md)
-- [Roteiro para apresentação](docs/ROTEIRO_DE_APRESENTACAO.md)
-- [Histórico de alterações](ALTERACOES_DESTA_VERSAO.md)
