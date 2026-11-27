@@ -117,7 +117,7 @@ No modo local, o programa utiliza os arquivos `.dat` na pasta `data/`. No modo M
 
 O `.gitignore` evita incluir automaticamente arquivos `.dat` e documentos gerados no Git. **Antes de publicar o repositório**, confira se os arquivos locais não contêm dados pessoais ou informações que não devam ser compartilhadas. Não envie dados reais de clientes ao GitHub.
 
-## MySQL — etapa 6
+## MySQL
 
 `ClienteDAO`, `VeiculoDAO` e `ContratoDAO` estão conectados ao `LocadoraService`. Com `ROTA_SEGURA_USAR_MYSQL=true`, clientes, veículos e contratos são carregados e gravados no banco. A abertura de locação e a devolução utilizam transações JDBC para atualizar contrato e status do veículo de forma atômica, com bloqueio do veículo durante a abertura.
 
